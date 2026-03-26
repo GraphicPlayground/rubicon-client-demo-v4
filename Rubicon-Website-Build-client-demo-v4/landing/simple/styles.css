@@ -1,0 +1,174 @@
+/* ============================================
+   OPTION A: SIMPLE UNDER CONSTRUCTION PAGE
+   Minimal styling, no animations
+   ============================================ */
+
+/* CSS Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: #1a1a1a;
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Main Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Logo Section */
+.logo-section {
+  text-align: center;
+  margin-bottom: 60px;
+  padding-top: 20px;
+}
+
+.logo {
+  max-width: 280px;
+  height: auto;
+}
+
+/* Hero Section */
+.hero-section {
+  margin-bottom: 60px;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-height: 500px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Content Section */
+.content-section {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.headline {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 3rem;
+  font-weight: 300;
+  color: #1a1a1a;
+  margin-bottom: 24px;
+  letter-spacing: -0.02em;
+}
+
+.supporting-text {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: #4a4a4a;
+  margin-bottom: 60px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Contact Section */
+.contact-wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  margin-top: 60px;
+  padding-top: 40px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.contact-office {
+  text-align: left;
+}
+
+.office-name {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+}
+
+.office-address,
+.office-phone,
+.office-email {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #4a4a4a;
+  margin-bottom: 8px;
+}
+
+.office-phone a,
+.office-email a {
+  color: #1a1a1a;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-bottom-color 0.2s ease;
+}
+
+.office-phone a:hover,
+.office-email a:hover {
+  border-bottom-color: #1a1a1a;
+}
+
+/* Responsive Design */
+@media screen and (min-width: 768px) {
+  .container {
+    padding: 60px 40px;
+  }
+
+  .logo {
+    max-width: 320px;
+  }
+
+  .headline {
+    font-size: 4rem;
+  }
+
+  .supporting-text {
+    font-size: 1.25rem;
+  }
+
+  .contact-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 60px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .container {
+    padding: 80px 60px;
+  }
+
+  .logo-section {
+    margin-bottom: 80px;
+  }
+
+  .hero-section {
+    margin-bottom: 80px;
+  }
+
+  .headline {
+    font-size: 4.5rem;
+  }
+
+  .contact-wrapper {
+    gap: 80px;
+  }
+}
